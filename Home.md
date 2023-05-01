@@ -1,4 +1,4 @@
-Welcome to the L-notes wiki!
+# Welcome to the L-notes wiki!
 ```javascript
 let a = 0;
 ```
