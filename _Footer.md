@@ -1,1 +1,1 @@
-[HTML](https://github.com/x0y0z0/L-notes/wiki/HTML-Notes)
+[HTML](https://github.com/x0y0z0/L-notes/wiki/HTML-Notes)[JS](https://github.com/x0y0z0/L-notes/wiki/HTML-Notes)
